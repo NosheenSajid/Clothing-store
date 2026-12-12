@@ -3,6 +3,8 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/config/database.php';
+$pageTitle = 'Home | boutique123.great-site.net';
+$pageDescription = 'Home. From boutique123.great-site.net.';
 require_once __DIR__ . '/includes/header.php';
 
 $stmt = $pdo->prepare('SELECT id, name, slug, price, sale_price, main_image, stock, status FROM products WHERE status = 1 ORDER BY created_at DESC, id DESC LIMIT 4');

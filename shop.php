@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+$pageTitle = 'Shop | boutique123.great-site.net';
+$pageDescription = 'Shop. From boutique123.great-site.net.';
 require_once __DIR__ . '/includes/header.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {

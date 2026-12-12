@@ -29,9 +29,10 @@ ensureProductSizeSupport();
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>
-        <?= htmlspecialchars(APP_NAME) ?>
-    </title>
+    <title><?= htmlspecialchars($pageTitle ?? APP_NAME) ?></title>
+    <?php if (!empty($pageDescription)): ?>
+    <meta name="description" content="<?= htmlspecialchars($pageDescription) ?>">
+    <?php endif; ?>
 
 
     <style>
