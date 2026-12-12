@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+$pageTitle = 'About | boutique123.great-site.net';
+$pageDescription = 'About. From boutique123.great-site.net.';
 require_once __DIR__ . '/includes/header.php';
 
 ?>
